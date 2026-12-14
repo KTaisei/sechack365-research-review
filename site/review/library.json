@@ -1,0 +1,293 @@
+{
+  "version": 2,
+  "folders": [
+    {
+      "id": "folder-36213460c7b6abdf84c5",
+      "parentId": null,
+      "title": "review-11b12c957e51"
+    },
+    {
+      "id": "folder-48ab16af886de960e045",
+      "parentId": "folder-36213460c7b6abdf84c5",
+      "title": "質問1用"
+    },
+    {
+      "id": "folder-d8aacee1fb7d8c558e0c",
+      "parentId": "folder-36213460c7b6abdf84c5",
+      "title": "質問2用"
+    },
+    {
+      "id": "folder-5f76fbcbf99e385afbec",
+      "parentId": "folder-36213460c7b6abdf84c5",
+      "title": "質問3用"
+    },
+    {
+      "id": "folder-d6fd4ccfd7b7caf102c3",
+      "parentId": "folder-5f76fbcbf99e385afbec",
+      "title": "設計工学"
+    },
+    {
+      "id": "folder-6d97f999417d97f5e40b",
+      "parentId": "folder-5f76fbcbf99e385afbec",
+      "title": "微分"
+    },
+    {
+      "id": "folder-965e409baf6d44f1ce5d",
+      "parentId": null,
+      "title": "review-5e43e44d4c9b"
+    },
+    {
+      "id": "folder-1c1bffca380e1ab12f98",
+      "parentId": "folder-965e409baf6d44f1ce5d",
+      "title": "質問1用"
+    },
+    {
+      "id": "folder-27ceb00b7e4edaa75dbb",
+      "parentId": "folder-965e409baf6d44f1ce5d",
+      "title": "質問2用"
+    },
+    {
+      "id": "folder-a63c723f00ad09b5d071",
+      "parentId": "folder-965e409baf6d44f1ce5d",
+      "title": "質問3用"
+    },
+    {
+      "id": "folder-694da61cb436a548295f",
+      "parentId": null,
+      "title": "review-e43db5601dd8"
+    },
+    {
+      "id": "folder-7c17d4a20c1e150287ce",
+      "parentId": "folder-694da61cb436a548295f",
+      "title": "質問1用"
+    },
+    {
+      "id": "folder-e8625689aef98f6d29bc",
+      "parentId": "folder-694da61cb436a548295f",
+      "title": "質問2用"
+    },
+    {
+      "id": "folder-9ee63336d38c8172a473",
+      "parentId": "folder-694da61cb436a548295f",
+      "title": "質問3用"
+    }
+  ],
+  "files": [
+    {
+      "id": "image-397c9421998e879b9e04",
+      "folderId": "folder-48ab16af886de960e045",
+      "name": "微分_ナレッジグラフ_独自システム作成.png",
+      "path": "review/images/cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee.png",
+      "mime": "image/png",
+      "size": 225419,
+      "sha256": "cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee"
+    },
+    {
+      "id": "image-dc5c3029864399a05cc8",
+      "folderId": "folder-d8aacee1fb7d8c558e0c",
+      "name": "calculus_professor_review_roadmap.pdf",
+      "path": "review/images/fbd8c6fe8cd8de46d8fb775b8c0b71aea282c3f67ca7b2a91f85f5b53c2e4559.pdf",
+      "mime": "application/pdf",
+      "size": 2188087,
+      "sha256": "fbd8c6fe8cd8de46d8fb775b8c0b71aea282c3f67ca7b2a91f85f5b53c2e4559"
+    },
+    {
+      "id": "image-4d19e3531773c4178f31",
+      "folderId": "folder-5f76fbcbf99e385afbec",
+      "name": "00_比較対象の説明.pdf",
+      "path": "review/images/03b0839686786d9a4c318a3ed46f15ec4c6379f65b8299eccba1b2adeb8e1c62.pdf",
+      "mime": "application/pdf",
+      "size": 95711,
+      "sha256": "03b0839686786d9a4c318a3ed46f15ec4c6379f65b8299eccba1b2adeb8e1c62"
+    },
+    {
+      "id": "image-7169c515294e7fc0b5fc",
+      "folderId": "folder-d6fd4ccfd7b7caf102c3",
+      "name": "Claude_生成.png",
+      "path": "review/images/26a41ae3d1f1ee0f7425f4330cd8615398e5b0933dcc4d9d9e02842c2232d915.png",
+      "mime": "image/png",
+      "size": 320331,
+      "sha256": "26a41ae3d1f1ee0f7425f4330cd8615398e5b0933dcc4d9d9e02842c2232d915"
+    },
+    {
+      "id": "image-92fbc7fb772418f91441",
+      "folderId": "folder-d6fd4ccfd7b7caf102c3",
+      "name": "Gemini_Generated_Image_y82s33y82s33y82s.jpeg",
+      "path": "review/images/75e1de03a40407feadf6f0c069b0eb50c809f7f5c152cbe9f7ef8ff02340e4ff.jpeg",
+      "mime": "image/jpeg",
+      "size": 1752221,
+      "sha256": "75e1de03a40407feadf6f0c069b0eb50c809f7f5c152cbe9f7ef8ff02340e4ff"
+    },
+    {
+      "id": "image-326623ba9f2ea434acb3",
+      "folderId": "folder-d6fd4ccfd7b7caf102c3",
+      "name": "独自システム_生成.png",
+      "path": "review/images/44b6036cdaa26aa4dc5389ad17eb8f100431be7c16a68cb3c89f87c3f370e96c.png",
+      "mime": "image/png",
+      "size": 385022,
+      "sha256": "44b6036cdaa26aa4dc5389ad17eb8f100431be7c16a68cb3c89f87c3f370e96c"
+    },
+    {
+      "id": "image-4be1ba7e3a2ab614916a",
+      "folderId": "folder-6d97f999417d97f5e40b",
+      "name": "claude_生成_ナレッジグラフ.png",
+      "path": "review/images/79a2a17106d61593c338c53b75155660667393ec0d7b90b19d54df388a8d4442.png",
+      "mime": "image/png",
+      "size": 348762,
+      "sha256": "79a2a17106d61593c338c53b75155660667393ec0d7b90b19d54df388a8d4442"
+    },
+    {
+      "id": "image-7952afa1a0ae626b6944",
+      "folderId": "folder-6d97f999417d97f5e40b",
+      "name": "Gemini_生成_ナレッジグラフ.jpeg",
+      "path": "review/images/3a3e4bc3f592d6d9d659f3572afb411a6a17a7e5841e5c58e15f58fae6091d3d.jpeg",
+      "mime": "image/jpeg",
+      "size": 1760564,
+      "sha256": "3a3e4bc3f592d6d9d659f3572afb411a6a17a7e5841e5c58e15f58fae6091d3d"
+    },
+    {
+      "id": "image-e84ca4277c4ba747d8bd",
+      "folderId": "folder-6d97f999417d97f5e40b",
+      "name": "微分_ナレッジグラフ_独自システム作成.png",
+      "path": "review/images/cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee.png",
+      "mime": "image/png",
+      "size": 225419,
+      "sha256": "cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee"
+    },
+    {
+      "id": "image-27b95b533c101521a41c",
+      "folderId": "folder-36213460c7b6abdf84c5",
+      "name": "謝辞.pdf",
+      "path": "review/images/78f2a68a8e737f2450ebe32ff1874596a1aaa61e77390d0865fb823a3f99fb2a.pdf",
+      "mime": "application/pdf",
+      "size": 75223,
+      "sha256": "78f2a68a8e737f2450ebe32ff1874596a1aaa61e77390d0865fb823a3f99fb2a"
+    },
+    {
+      "id": "image-e6387870b74c1bbded77",
+      "folderId": "folder-1c1bffca380e1ab12f98",
+      "name": "微分_ナレッジグラフ_独自システム作成.png",
+      "path": "review/images/cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee.png",
+      "mime": "image/png",
+      "size": 225419,
+      "sha256": "cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee"
+    },
+    {
+      "id": "image-2cd751f431541f7fe08b",
+      "folderId": "folder-27ceb00b7e4edaa75dbb",
+      "name": "calculus_professor_review_roadmap.pdf",
+      "path": "review/images/fbd8c6fe8cd8de46d8fb775b8c0b71aea282c3f67ca7b2a91f85f5b53c2e4559.pdf",
+      "mime": "application/pdf",
+      "size": 2188087,
+      "sha256": "fbd8c6fe8cd8de46d8fb775b8c0b71aea282c3f67ca7b2a91f85f5b53c2e4559"
+    },
+    {
+      "id": "image-741211260e3c3b4c9175",
+      "folderId": "folder-a63c723f00ad09b5d071",
+      "name": "00_比較対象の説明.pdf",
+      "path": "review/images/73b53d5e8c3f0f0b6d3d362b0dd76bc10e9108432681ae6d60976862ad3e1591.pdf",
+      "mime": "application/pdf",
+      "size": 90992,
+      "sha256": "73b53d5e8c3f0f0b6d3d362b0dd76bc10e9108432681ae6d60976862ad3e1591"
+    },
+    {
+      "id": "image-13c9d5fbad01b1a5e0b8",
+      "folderId": "folder-a63c723f00ad09b5d071",
+      "name": "claude_生成_ナレッジグラフ.png",
+      "path": "review/images/79a2a17106d61593c338c53b75155660667393ec0d7b90b19d54df388a8d4442.png",
+      "mime": "image/png",
+      "size": 348762,
+      "sha256": "79a2a17106d61593c338c53b75155660667393ec0d7b90b19d54df388a8d4442"
+    },
+    {
+      "id": "image-05e17af3297e8bd9f64f",
+      "folderId": "folder-a63c723f00ad09b5d071",
+      "name": "Gemini_生成_ナレッジグラフ.jpeg",
+      "path": "review/images/3a3e4bc3f592d6d9d659f3572afb411a6a17a7e5841e5c58e15f58fae6091d3d.jpeg",
+      "mime": "image/jpeg",
+      "size": 1760564,
+      "sha256": "3a3e4bc3f592d6d9d659f3572afb411a6a17a7e5841e5c58e15f58fae6091d3d"
+    },
+    {
+      "id": "image-aa48a6d30d8d4e67a9ab",
+      "folderId": "folder-a63c723f00ad09b5d071",
+      "name": "微分_ナレッジグラフ_独自システム作成.png",
+      "path": "review/images/cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee.png",
+      "mime": "image/png",
+      "size": 225419,
+      "sha256": "cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee"
+    },
+    {
+      "id": "image-fe9c7cc4fb9d5a00e77b",
+      "folderId": "folder-965e409baf6d44f1ce5d",
+      "name": "謝辞.pdf",
+      "path": "review/images/78f2a68a8e737f2450ebe32ff1874596a1aaa61e77390d0865fb823a3f99fb2a.pdf",
+      "mime": "application/pdf",
+      "size": 75223,
+      "sha256": "78f2a68a8e737f2450ebe32ff1874596a1aaa61e77390d0865fb823a3f99fb2a"
+    },
+    {
+      "id": "image-cf4dc631832c8eb51bc5",
+      "folderId": "folder-7c17d4a20c1e150287ce",
+      "name": "微分_ナレッジグラフ_独自システム作成.png",
+      "path": "review/images/cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee.png",
+      "mime": "image/png",
+      "size": 225419,
+      "sha256": "cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee"
+    },
+    {
+      "id": "image-61efec45b20a61354ff8",
+      "folderId": "folder-e8625689aef98f6d29bc",
+      "name": "calculus_professor_review_roadmap.pdf",
+      "path": "review/images/fbd8c6fe8cd8de46d8fb775b8c0b71aea282c3f67ca7b2a91f85f5b53c2e4559.pdf",
+      "mime": "application/pdf",
+      "size": 2188087,
+      "sha256": "fbd8c6fe8cd8de46d8fb775b8c0b71aea282c3f67ca7b2a91f85f5b53c2e4559"
+    },
+    {
+      "id": "image-e64f4453f30049c9f9fa",
+      "folderId": "folder-9ee63336d38c8172a473",
+      "name": "00_比較対象の説明.pdf",
+      "path": "review/images/e70b8a8dcea96841c2ee805439b0c03aa12c8ce99debfb82a1ef2c723c5fbca6.pdf",
+      "mime": "application/pdf",
+      "size": 92280,
+      "sha256": "e70b8a8dcea96841c2ee805439b0c03aa12c8ce99debfb82a1ef2c723c5fbca6"
+    },
+    {
+      "id": "image-8efc62e82ac349e67f3a",
+      "folderId": "folder-9ee63336d38c8172a473",
+      "name": "claude_生成_ナレッジグラフ.png",
+      "path": "review/images/2f1bb5d98a1a44cd897dd0249e95ed7df90a976dd4d2aeb69cf339de693df350.png",
+      "mime": "image/png",
+      "size": 319365,
+      "sha256": "2f1bb5d98a1a44cd897dd0249e95ed7df90a976dd4d2aeb69cf339de693df350"
+    },
+    {
+      "id": "image-6931192041570859ee46",
+      "folderId": "folder-9ee63336d38c8172a473",
+      "name": "Gemini_生成_ナレッジグラフ.jpeg",
+      "path": "review/images/dda74cb78cf5a3494cae08547d24a248fd8cb70cfe48f3126ae4f9d150af57f3.jpeg",
+      "mime": "image/jpeg",
+      "size": 1698030,
+      "sha256": "dda74cb78cf5a3494cae08547d24a248fd8cb70cfe48f3126ae4f9d150af57f3"
+    },
+    {
+      "id": "image-b6abe1cf74d69dd0c17a",
+      "folderId": "folder-9ee63336d38c8172a473",
+      "name": "独自システム_生成.png",
+      "path": "review/images/b715599fc299596c24ed69e24c41dde02efbef262e3b1859364497bdd7f72b9a.png",
+      "mime": "image/png",
+      "size": 216110,
+      "sha256": "b715599fc299596c24ed69e24c41dde02efbef262e3b1859364497bdd7f72b9a"
+    },
+    {
+      "id": "image-f659f10839ac070f3165",
+      "folderId": "folder-694da61cb436a548295f",
+      "name": "謝辞.pdf",
+      "path": "review/images/78f2a68a8e737f2450ebe32ff1874596a1aaa61e77390d0865fb823a3f99fb2a.pdf",
+      "mime": "application/pdf",
+      "size": 75223,
+      "sha256": "78f2a68a8e737f2450ebe32ff1874596a1aaa61e77390d0865fb823a3f99fb2a"
+    }
+  ]
+}

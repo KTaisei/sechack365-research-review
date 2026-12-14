@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "reviewers": [
+    {
+      "token": "11b12c957e513e10eff858b0a213208a",
+      "folders": [
+        "review-11b12c957e51"
+      ]
+    },
+    {
+      "token": "5e43e44d4c9b46ed00ee5ff818f6a69d",
+      "folders": [
+        "review-5e43e44d4c9b"
+      ]
+    },
+    {
+      "token": "e43db5601dd815a1d55d7c6822d6b678",
+      "folders": [
+        "review-e43db5601dd8"
+      ]
+    }
+  ]
+}

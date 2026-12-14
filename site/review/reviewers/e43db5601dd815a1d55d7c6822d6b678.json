@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "title": "評価資料",
+  "folders": [
+    {
+      "id": "folder-694da61cb436a548295f",
+      "parentId": null,
+      "title": "review-e43db5601dd8"
+    },
+    {
+      "id": "folder-7c17d4a20c1e150287ce",
+      "parentId": "folder-694da61cb436a548295f",
+      "title": "質問1用"
+    },
+    {
+      "id": "folder-e8625689aef98f6d29bc",
+      "parentId": "folder-694da61cb436a548295f",
+      "title": "質問2用"
+    },
+    {
+      "id": "folder-9ee63336d38c8172a473",
+      "parentId": "folder-694da61cb436a548295f",
+      "title": "質問3用"
+    }
+  ],
+  "files": [
+    {
+      "id": "image-cf4dc631832c8eb51bc5",
+      "folderId": "folder-7c17d4a20c1e150287ce",
+      "name": "微分_ナレッジグラフ_独自システム作成.png",
+      "path": "review/images/cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee.png",
+      "mime": "image/png",
+      "size": 225419,
+      "sha256": "cc4bfbba90c9e7ddd53d13550a2d2269f3ec2b9fa52950c7d3739c4469efb6ee"
+    },
+    {
+      "id": "image-61efec45b20a61354ff8",
+      "folderId": "folder-e8625689aef98f6d29bc",
+      "name": "calculus_professor_review_roadmap.pdf",
+      "path": "review/images/fbd8c6fe8cd8de46d8fb775b8c0b71aea282c3f67ca7b2a91f85f5b53c2e4559.pdf",
+      "mime": "application/pdf",
+      "size": 2188087,
+      "sha256": "fbd8c6fe8cd8de46d8fb775b8c0b71aea282c3f67ca7b2a91f85f5b53c2e4559"
+    },
+    {
+      "id": "image-e64f4453f30049c9f9fa",
+      "folderId": "folder-9ee63336d38c8172a473",
+      "name": "00_比較対象の説明.pdf",
+      "path": "review/images/e70b8a8dcea96841c2ee805439b0c03aa12c8ce99debfb82a1ef2c723c5fbca6.pdf",
+      "mime": "application/pdf",
+      "size": 92280,
+      "sha256": "e70b8a8dcea96841c2ee805439b0c03aa12c8ce99debfb82a1ef2c723c5fbca6"
+    },
+    {
+      "id": "image-8efc62e82ac349e67f3a",
+      "folderId": "folder-9ee63336d38c8172a473",
+      "name": "claude_生成_ナレッジグラフ.png",
+      "path": "review/images/2f1bb5d98a1a44cd897dd0249e95ed7df90a976dd4d2aeb69cf339de693df350.png",
+      "mime": "image/png",
+      "size": 319365,
+      "sha256": "2f1bb5d98a1a44cd897dd0249e95ed7df90a976dd4d2aeb69cf339de693df350"
+    },
+    {
+      "id": "image-6931192041570859ee46",
+      "folderId": "folder-9ee63336d38c8172a473",
+      "name": "Gemini_生成_ナレッジグラフ.jpeg",
+      "path": "review/images/dda74cb78cf5a3494cae08547d24a248fd8cb70cfe48f3126ae4f9d150af57f3.jpeg",
+      "mime": "image/jpeg",
+      "size": 1698030,
+      "sha256": "dda74cb78cf5a3494cae08547d24a248fd8cb70cfe48f3126ae4f9d150af57f3"
+    },
+    {
+      "id": "image-b6abe1cf74d69dd0c17a",
+      "folderId": "folder-9ee63336d38c8172a473",
+      "name": "独自システム_生成.png",
+      "path": "review/images/b715599fc299596c24ed69e24c41dde02efbef262e3b1859364497bdd7f72b9a.png",
+      "mime": "image/png",
+      "size": 216110,
+      "sha256": "b715599fc299596c24ed69e24c41dde02efbef262e3b1859364497bdd7f72b9a"
+    },
+    {
+      "id": "image-f659f10839ac070f3165",
+      "folderId": "folder-694da61cb436a548295f",
+      "name": "謝辞.pdf",
+      "path": "review/images/78f2a68a8e737f2450ebe32ff1874596a1aaa61e77390d0865fb823a3f99fb2a.pdf",
+      "mime": "application/pdf",
+      "size": 75223,
+      "sha256": "78f2a68a8e737f2450ebe32ff1874596a1aaa61e77390d0865fb823a3f99fb2a"
+    }
+  ]
+}

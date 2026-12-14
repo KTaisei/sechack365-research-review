@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#0017c1">
+ <meta name="description" content="ナレッジグラフ・学習プランの画像・PDF資料を見ながら、概念と前提関係、復習への有用性、LLM直接生成との違いを評価する資料室。">
+ <title>評価資料 | SecHack365</title>
+ <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="./assets/drive.css">
+ <link rel="stylesheet" href="./assets/introduction.css">
+ <script src="./assets/drive.js" type="module"></script>
+</head>
+<body>
+ <a class="skip-link" href="#main">資料へスキップ</a>
+ <header class="app-header"><button class="icon-button mobile-menu" id="menu-button" aria-label="フォルダ一覧を開く" aria-expanded="false">☰</button><a href="#files" class="brand"><span>SecHack365<small>ナレッジグラフ・学習プランの評価</small></span></a><label class="global-search"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="資料を検索" placeholder="資料を検索"></label><button class="button ghost" id="guide-button">評価ガイド</button><button class="avatar" id="save-info" aria-label="保存について">?</button></header>
+ <div class="layout"><aside class="folder-sidebar" id="sidebar" aria-label="資料フォルダ"><nav id="folder-nav" aria-label="すべての資料"></nav><h2 class="folder-heading" id="folder-heading">資料フォルダ</h2><nav id="folder-tree" aria-label="登録済みのフォルダ"></nav><button class="sidebar-link" id="replay-intro">研究の概要を見る</button><div class="sidebar-bottom"><span class="green-dot"></span> 評価メモはこの端末に保存<p>回答を書き出して研究者に共有できます。</p></div></aside>
+ <main id="main" tabindex="-1"><div class="loading">資料室を準備しています…</div></main></div>
+ <dialog id="guide-dialog" aria-labelledby="guide-title"><div class="dialog-heading"><div><h2 id="guide-title">評価していただきたい3つの点</h2></div><button class="icon-button" data-close="guide-dialog" aria-label="閉じる">×</button></div><div id="guide-content"></div><div class="dialog-actions"><a class="button" href="./templates/graph-review-guide.md" download>評価基準を保存 ↓</a><button class="button primary" data-close="guide-dialog">資料を見る</button></div></dialog>
+ <dialog id="info-dialog" aria-labelledby="info-title"><div class="dialog-heading"><h2 id="info-title">資料とメモの保存について</h2><button class="icon-button" data-close="info-dialog" aria-label="閉じる">×</button></div><p>登録済みの画像・PDF資料を閲覧し、3つの質問にご回答ください。フォルダごとに評価メモを残せます。「すべての資料」では資料全体へのメモを書けます。</p><p>評価メモはこのブラウザ内に自動保存します。「メモを書き出す」から3問の回答をまとめて保存し、研究者に共有してください。回答は自動送信されません。</p><p>ブラウザのデータを削除すると保存したメモも失われるため、大切な回答は書き出して保管してください。</p></dialog>
+ <footer class="site-credit">出典：<a href="https://design.digital.go.jp/dads/" target="_blank" rel="noopener">デジタル庁デザインシステム</a>を参考に、本サイト向けに調整しています。</footer>
+ <div class="toast" id="toast" role="status" aria-live="polite"></div>
+ <noscript>この資料室にはJavaScriptが必要です。<a href="./templates/graph-review-guide.md">評価ガイドをダウンロード</a>できます。</noscript>
+</body>
+</html>

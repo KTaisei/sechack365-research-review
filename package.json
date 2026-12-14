@@ -1,0 +1,17 @@
+{
+  "name": "sechack365-research-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --directory site --bind 127.0.0.1",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node tests/run.mjs",
+    "materials": "node scripts/prepare-materials.mjs",
+    "reviewer": "node scripts/reviewers.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
